@@ -1,0 +1,288 @@
+{
+	"title": {
+		"media": {
+			"url": "https://atriainnovation.com/uploads/2023/11/portada-9-900x743-c-center.jpg",
+			"caption": "",
+			"credit": "ATRIA Innovation"
+		},
+		"text": {
+			"headline": "Evolution of Machine Learning <br/> 1943 - Present",
+			"text": "<p>Machine learning is the creation and application of computer systems that learn and adapt without explicit instructions.  It uses computers and statistical models to evaluate data trends and assume results. It aims to enable computers and machines to learn in the same method that humans do, to execute tasks autonomously, and to improve their performance and accuracy over time and with exposure to diverse data.</p>"
+		}
+	},
+	"events": [
+		{
+			"media": {
+				"url": "https://figures.semanticscholar.org/8056242a82ecc5e0064d4ff187fb07c5853fe8a6/3-Figure2-1.png",
+				"caption": "Pitts (left) and McCulloch (right) in 1949",
+				"credit": "<a href='https://www.semanticscholar.org/paper/On-the-legacy-of-W.S.-McCulloch-Moreno-D%C3%ADaz-Moreno-D%C3%ADaz/8056242a82ecc5e0064d4ff187fb07c5853fe8a6/figure/1'> Semantic Scholar</a>" 
+			},
+			"start_date": {
+				"month": null,
+				"day": null,
+				"year": "1943"
+			},
+			"text": {
+				"headline": "Early Stages",
+				"text": "<p>Logician Walter Pitts and neuroscientist Warren McCulloch produced the first mathematical modeling of a neural network to construct algorithms that replicate human brain processes.  McCulloch and Pitts's paper provided a way to describe brain functions in abstract terms, and showed that simple elements connected in a neural network can have immense computational power.</p>"
+			}
+		},
+		{
+			"media": {
+				"url": "https://scx1.b-cdn.net/csz/news/800a/2012/alanturingat.jpg",
+				"caption": "Alan Turing",
+				"credit": "Credit: MARK"
+			},
+			"start_date": {
+				"year": "1950"
+			},
+			"text": {
+				"headline": "The Turing Test",
+				"text": "The Turing test and the development of artificial intelligence were first introduced by Alan Turing in his book Computing Machinery and Intelligence. . He introduced the Turing Test as a way to evaluate machine intelligence through conversation. If a machine has communication abilities with a human without being identified as a machine, it has proven human intelligence."
+			}
+		},
+		{
+			"media": {
+				"url": "https://youtu.be/T_IsYnRGNls?si=USPsZjdz4N2KMIkX",
+				"caption": "",
+				"credit": "Video Game History Project"
+			},
+			"start_date": {
+				"year": "1952"
+			},
+			"text": {
+				"headline": "Samuel’s Checkers Program",
+				"text": "Arthur Samuel created the world’s first self-learning program in 1952, a checkers-playing AI that improved by playing games. It demonstrated the promise of machine learning through experiential improvement"
+			}
+		},
+		{
+			"media": {
+				"url": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2011/10/31/20/48-John-McCarthy-AP.jpg?quality=75&width=1250&crop=3%3A2%2Csmart&auto=webp",
+				"caption": "Always inventing, inventing, inventing': McCarthy at work in his artificial intelligence laboratory at Stanford (AP)",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "1956"
+			},
+			"text": {
+				"headline": "Birth of Artificial Intelligence",
+				"text": "John McCarthy and others first used the term artificial intelligence in 1956.  He coined the phrase while planning a workshop to explore the idea of thinking machines at Dartmouth College.  Many people believe that this session marked the official beginning of AI research."
+			}
+		},
+		{
+			"media": {
+				"url": "https://news.cornell.edu/sites/default/files/styles/story_thumbnail_xlarge/public/2019-09/0925_rosenblatt_main.jpg?itok=SE0aS7ds",
+				"caption": "Frank Rosenblatt ’50, Ph.D. ’56, works on the “electronic profile analyzing computer” – a precursor to the perceptron.",
+				"credit": "Division of Rare and Manuscript Collections"
+			},
+			"start_date": {
+				"year": "1958"
+			},
+			"text": {
+				"headline": "The Perceptron Model",
+				"text": "Frank Rosenblatt created the Perceptron, a revolutionary neural network that was capable of acquiring binary classifications. The perceptron was among the first models to exhibit machine learning.  It demonstrated that a simple algorithm's parameters could be adjusted based on input data to increase performance, paving the way for more complex learning algorithms."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.mscroggs.co.uk/img/320/menace.jpg",
+				"caption": "The original MENACE.",
+				"credit": "Taken from Trial and error by Donald Michie"
+			},
+			"start_date": {
+				"year": "1963"
+			},
+			"text": {
+				"headline": "MENACE",
+				"text": "MENACE, or Matchbox Educable Noughts and Crosses Engine, is a program that Donald Michie developed.  This machine learns the game of Noughts and Crosses on its own and gets smarter by competing against humans."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.researchgate.net/profile/Shaghindheran-Rajanderan-2/publication/353998988/figure/fig1/AS:1058469029367808@1629370090294/nterface-of-Eliza-Chatbot-Malykh-2017.png",
+				"caption": "Sample Interface of ELIZA",
+				"credit": "(Malykh, 2017)"
+			},
+			"start_date": {
+				"year": "1966"
+			},
+			"text": {
+				"headline": "ELIZA: The First ChatBot",
+				"text": "ELIZA is one of the first computer programs created to interpret natural language and have human-like conversations.  ELIZA, which was created by Joseph Weizenbaum, was not designed to actually comprehend conversations.  Rather, it was intended to simulate a human-like dialogue by generating responses through basic pattern matching and replacement algorithms."
+			}
+		},
+		{
+			"media": {
+				"url": "",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "1974"
+			},
+			"end_date": {
+				"year": "1980"
+			},
+			"text": {
+				"headline": "First AI Winter",
+				"text": "For artificial intelligence (AI) research and development, AI winter is a quiet time of year.  Funding for AI projects has gone through several cycles of activity and inactivity throughout the years.  Winter is a term used to characterize times of dormancy during which consumer interest in AI wanes."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.researchgate.net/profile/Kunihiko-Fukushima-2/publication/336163445/figure/fig1/AS:809198191398912@1569939291177/The-architecture-of-the-neocognitron.png",
+				"caption": "The architecture of Neocognitron",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "1979"
+			},
+			"text": {
+				"headline": "Neocognitron",
+				"text": "In 1979, Kunihiko Fukushima created the Neocognitron, a hierarchical multilayered artificial neural network that learns to detect visual patterns. It may be one of the first instances of what was later referred to as \"deep learning.\"  Neocognitron was used to recognize handwritten characters and other pattern recognition applications."
+			}
+		},
+		{
+			"media": {
+				"url": "",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "1987"
+			},
+			"end_date": {
+				"year": "1993"
+			},
+			"text": {
+				"headline": "Second AI Winter",
+				"text": "In the 1980s, expert systems struggled to solve specific, computationally hard logic problems due to the high cost of storage and the lack of expertise in solving these problems. This led to a collapse in AI funding, resulting in the Second AI Winter, which began with the collapse of the market for specialized AI hardware in 1987."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.researchgate.net/profile/Shervin-Minaee/publication/340523298/figure/fig28/AS:878252277104643@1586403068872/Architecture-of-a-CNN-model-courtesy-of-Yann-LeCun-25.png",
+				"caption": "Architecture of a CNN model",
+				"credit": "Courtesy of Yann Lecun"
+			},
+			"start_date": {
+				"year": "1989"
+			},
+			"text": {
+				"headline": "Convolutional Neural Networks",
+				"text": "Yann LeCun, Yoshua Bengio, and Patrick Haffner demonstrated how convolutional neural networks (CNNs) can recognize handwritten characters, demonstrating the applicability of neural networks to real-world issues.  Convolutional neural networks transformed how machines handle visual data by replicating the human brain."
+			}
+		},
+		{
+			"media": {
+				"url": "https://cdn.britannica.com/62/71262-050-25BFC8AB/Garry-Kasparov-Deep-Blue-IBM-computer.jpg?w=300",
+				"caption": " World chess champion Garry Kasparov playing against Deep Blue",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "1997"
+			},
+			"text": {
+				"headline": "Deep Blue defeats Kasparov",
+				"text": "In 1997, IBM's Deep Blue became the first computer system to defeat a reigning world chess champion in a match played under conventional tournament rules.  IBM's triumph in the six-game marathon versus Garry Kasparov signaled a watershed moment in computing, heralding a future in which supercomputers and artificial intelligence may mimic human thought."
+			}
+		},
+		{
+			"media": {
+				"url": "https://cv.gluon.ai/_images/imagenet_banner.jpeg",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2009"
+			},
+			"text": {
+				"headline": "Founding of ImageNet",
+				"text": "In 2009, Fei-Fei Li, an AI scientist at Stanford, founded ImageNet, a free collection of over 14 million labeled photos.  The Internet is and was filled with unlabeled photos.  Labelled images were required to \"train\" neural networks.  Their aim was that massive data would transform the way machine learning works."
+			}
+		},
+		{
+			"media": {
+				"url": "",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2011"
+			},
+			"text": {
+				"headline": "GPU Powers Deep Learning Era",
+				"text": "By 2011, GPU speeds had grown dramatically, allowing for the construction of convolutional neural networks \"without\" layer-by-layer pre-training.  With greater processing speed, it became clear that deep learning offered considerable advantages in terms of efficiency and speed."
+			}
+		},
+		{
+			"media": {
+				"url": "https://static01.nyt.com/images/2012/06/26/business/CATS/CATS-superJumbo.jpg?quality=75&auto=webp",
+				"caption": "An image of a cat that a neural network taught itself to recognize",
+				"credit": "Jim Wilson/The New York Times"
+			},
+			"start_date": {
+				"year": "2012"
+			},
+			"text": {
+				"headline": "Google Brain Recognized Cats",
+				"text": "A Google research team builds a neural network using 16,000 computer processors to try to emulate the functioning of the human brain.  Given three days on YouTube and 10 million videos, the network taught itself how to recognize cats."
+			}
+		},
+		{
+			"media": {
+				"url": "https://miro.medium.com/v2/resize:fit:640/format:webp/1*3CEr3V8NdwNRfxa6GvOX-g.png",
+				"caption": "Sample Face Alignment of DeepFace",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2014"
+			},
+			"text": {
+				"headline": "DeepFace",
+				"text": "Facebook created DeepFace, a deep learning facial recognition technology that can detect human faces in digital photos with near-human accuracy.   The system uses a cascading method to align face photos into a general 3D shape model, and it is regarded as a breakthrough in deep learning for face identification."
+			}
+		},
+		{
+			"media": {
+				"url": "https://lh4.googleusercontent.com/3DgY99bH6RTVmkdkUeVvtLJXJX3rhhWVO9d2wHSOnP7XUyNQKO8hEFss-kgzr3aaILy3qesxi9ehVhmQ5gh27nj9Pox16DQDPi1kY-_hRFJrpts7iahLut_MvWeUg1veYW1OT_oZzVyPSIpnwLuXdIkUmO_MABrYYWElYV8f9AnMiwTpeC8H7JQJbOZiuQ",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2020"
+			},
+			"text": {
+				"headline": "GPT-3",
+				"text": "GPT-3, developed by OpenAI, scaled up to 175 billion parameters, making it one of the largest language models of its time. It could be applied to a wide range of tasks, including chatbots, voice assistants, content creation, translation, coding, and data analysis. By predicting the most likely next word in a sequence, GPT-3 was able to generate anything from short social media posts to long-form articles and emails with remarkable fluency."
+			}
+		},
+		{
+			"media": {
+				"url": "https://www.fahimai.com/wp-content/uploads/2024/05/openai-chatgpt-CTA.png",
+				"caption": "",
+				"credit": ""
+			},
+			"start_date": {
+				"year": "2022"
+			},
+			"text": {
+				"headline": "ChatGPT: The Golden Child of AI",
+				"text": "ChatGPT released the first widely accessible to the public an AI chatbot developed by Open AI that uses machine learning algorithms to process and analyze large amounts of data to generate responses to user inquiries. It can understand human language, both spoken and written, and provides an easily understandable answer in various formats with precise stipulations. The program can answer questions in various formats."
+			}
+		},
+		{
+  "start_date": {
+    "month": 8,
+    "day": 22,
+    "year": "2025"
+  },
+  "text": {
+    "headline": "References",
+    "text": "Karjian, R. (2024, June 13). History and evolution of machine learning: A timeline. WhatIs. https://www.techtarget.com/whatis/feature/History-and-evolution-of-machine-learning-A-timeline <br/><br/> Lutkevich, B. (2024, August 26). AI winter. Search Enterprise AI. https://www.techtarget.com/searchenterpriseai/definition/AI-winter <br/><br/> Quantum News. (2024, May 8). Yann LeCun. the French AI pioneer behind the convolutional neural network. Quantum Zeitgeist. https://quantumzeitgeist.com/yann-lecun-the-french-ai-pioneer-behind-the-convolutional-neural-network/ <br/><br/> Giacaglia, G. P. (2022, November 2). The Second AI Winter (1987–1993) — Making Things Think: How AI and Deep Learning Power the Products We Use. Holloway. https://www.holloway.com/g/making-things-think/sections/the-second-ai-winter-19871993 <br/><br/> Foote, K. D. (2024, October 29). A brief history of deep learning. DATAVERSITY. https://www.dataversity.net/brief-history-deep-learning/ <br/><br/> NPR. (2012, June 26). A massive Google network learns to identify — cats. NPR. https://www.npr.org/2012/06/26/155792609/a-massive-google-network-learns-to-identify <br/><br/> Belcic, I., & Stryker, C. (2025, April 17). GPT. IBM Think. https://www.ibm.com/think/topics/gpt"
+  }
+}
+
+
+	]
+}
